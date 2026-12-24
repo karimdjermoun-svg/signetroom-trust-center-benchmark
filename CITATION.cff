@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "SignetRoom B2B SaaS Trust Center & security.txt Adoption Benchmark (Open Dataset)"
+message: "If you use this dataset, please cite it and credit SignetRoom (https://signetroom.com)."
+type: dataset
+authors:
+  - name: "SignetRoom (SlateRule)"
+    website: "https://signetroom.com"
+license: CC-BY-4.0
+url: "https://signetroom.com/benchmarks/b2b-trust-center-index"
+repository-code: "https://github.com/karimdjermoun-svg/signetroom-trust-center-benchmark"
