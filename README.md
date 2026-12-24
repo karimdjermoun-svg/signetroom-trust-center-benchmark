@@ -1,5 +1,9 @@
 # SignetRoom B2B SaaS Trust Center & security.txt Adoption Benchmark (Open Dataset)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25588203.svg)](https://doi.org/10.5281/zenodo.25588203)
+
+> **Permanent citation (all versions):** `https://doi.org/10.5281/zenodo.25588203` (v1.0.0: `https://doi.org/10.5281/zenodo.25588204`)
+
 [![SignetRoom Live Badge](https://signetroom.com/badge/signetroom.svg)](https://signetroom.com/badges) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 Open, reproducible dataset measuring public **security-transparency signals** (public trust center, RFC 9116 `security.txt`, HSTS, DMARC, CAA) across **75 B2B SaaS and cloud vendors**.
